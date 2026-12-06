@@ -11,7 +11,6 @@ A complete, from-scratch implementation of a binary **Perceptron** classifier bu
 - [Mathematical Formulation](#mathematical-formulation)
 - [Implementation Highlights](#implementation-highlights)
 - [Results](#results)
-- [Getting Started](#getting-started)
 - [Project Structure](#project-structure)
 
 ---
